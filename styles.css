@@ -1,0 +1,39 @@
+
+body {
+  background-color: rosybrown;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #fff0f2;
+}
+
+.todo-list {
+  background-color: #e8b8c0;
+  padding: 20px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:link {
+  color: #6b3f4a;
+}
+
+a:visited {
+  color: #80566b;
+}
+
+a:hover {
+  color: #a52a2a;
+}
+
+a:focus {
+  outline: 2px solid #6b3f4a;
+}
+
+a:active {
+  color: #d2691e;
+}
